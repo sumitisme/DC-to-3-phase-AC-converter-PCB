@@ -21,7 +21,7 @@ Made for 12V
 ![Schematic of the board](Images/Board%20Schematic%20proto%207.png "Board Schematic")
 
 ## PCB Layout in 3D (Front)
-![3D layout of the PCB](Images/PCB%203d%20prot%20#7.png "3D layout")
+![3D layout of the PCB](Images/PCB%203d%20prot%207.png "3D layout")
 
 ## PCB Layout in KiCAD
-![Layout of the PCB](Images/PCB%20layout%20prot%20#7.png "Layout")
+![Layout of the PCB](Images/PCB%20layout%20prot%207.png "Layout")
