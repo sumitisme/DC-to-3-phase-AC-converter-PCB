@@ -1,5 +1,5 @@
 # DC-to-3-phase-AC-converter-PCB
-Made for 12V
+Made for 12V (most of the schematic work was done by Pukar Shiwakoti)
 
 ## Components
 * Screw Terminal 01x02 * 4
